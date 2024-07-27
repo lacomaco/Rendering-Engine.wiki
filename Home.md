@@ -104,3 +104,16 @@ Orthogonal Projection 특성상 카메라에 보이는 영역 이외의 영역�
 충분히 해상도가 확보되지 않으면 아래와 같이 그림자가 직각직각으로 나타나는 현상이 보이게 됩니다.
 
 ![2](https://github.com/user-attachments/assets/5b6d2372-8a46-4527-a8a2-02bd3d16f8dc)
+
+이를 해결하고자 CSM을 적용하였습니다.
+
+CSM은 Cascade Shadow Mapping의 약자로 여러개의 뎁스맵을 사용하여 그림자를 정밀하게 표현하는 기술입니다.
+
+View Frustum에서 거리별 섹션을 나누어 별도의 뎁스맵을 만듭니다. 가까운 거리는 더 높은 해상도를 가지고 먼 거리의 그림자는 낮은 해상도를 가지게 됩니다.
+
+![1](https://github.com/user-attachments/assets/642f2c1a-2ccd-4332-8e82-7a04edbefd15)
+
+저의 렌더링 엔진에선 그림자가 아래와 같이 기록됩니다.
+
+| ![1](https://github.com/user-attachments/assets/6478c1c8-d716-4929-8e0f-d272a0d160d3) | ![2](https://github.com/user-attachments/assets/4fe56370-5b25-46f2-9b95-5092f9bb2316) | ![3](https://github.com/user-attachments/assets/7f8908c4-9beb-401f-ad34-21cf455b7c16) |
+|:--------------------------:|:--------------------------:|:--------------------------:|
