@@ -97,4 +97,10 @@ PBR을 도입하면서 더 사실적인 고품질 그래픽 이미지를 생성�
 
 만약 광원이 Orthogonal Projection을 사용하는 Directional Light라면 그림자 해상도 문제에 직면하게 됩니다.
 
+![1](https://github.com/user-attachments/assets/b6150282-10df-4886-9672-75f73d3b5d09)
 
+Orthogonal Projection 특성상 카메라에 보이는 영역 이외의 영역도 뎁스를 Shadow Map에 기록하게 되고 이는 필연적으로 Shadow Map 해상도 이슈에 직면하게 됩니다.
+
+충분히 해상도가 확보되지 않으면 아래와 같이 그림자가 직각직각으로 나타나는 현상이 보이게 됩니다.
+
+![2](https://github.com/user-attachments/assets/5b6d2372-8a46-4527-a8a2-02bd3d16f8dc)
