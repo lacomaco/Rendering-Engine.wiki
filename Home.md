@@ -51,3 +51,4 @@ GI에는 IBL을 사용하였습니다. 언리얼엔진 논문에서 소개한 �
 
 | ![좌](https://github.com/user-attachments/assets/2412764d-56fb-4c24-913a-6249094d1c7a) | ![우](https://github.com/user-attachments/assets/62beb9e0-5c48-4a59-966a-cbfae954f1dd) |
 |:--------------------------:|:--------------------------:|
+| Phong + IBL | PBR + IBL |
