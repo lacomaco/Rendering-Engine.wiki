@@ -15,10 +15,6 @@
 
 **물리 기반 렌더링** : [언리얼 엔진에서 소개된 방식](https://cdn2.unrealengine.com/Resources/files/2013SiggraphPresentationsNotes-26915738.pdf)을 이용하여 구현되었습니다. BRDF 함수로 Cook-Torrance 모델을 사용하엿고 GI는 IBL 기법을 사용하였습니다.
 
-
-***
-
-
 **Bloom** : Bloom Disaster를 피하기 위해 업스케일과 다운스케일을 사용한 Physically Based Bloom을 사용하였습니다.
 
 **그림자** : 더 사실적인 그림자 묘사를 위해 PCF(Percentage-Closer Filtering)와 CSM(Cascaded Shadow Maps)을 적용하였습니다.
@@ -27,3 +23,16 @@
 
 **그 외 사소한 것들** : 그외에 SSAO, HDR, ACES Tone Mapping등 여러 기술을 혼합하여 엔진을 구성하였습니다. 하지만 이 부분은 작은 기능들이기 때문에 상세히 소개하지는 않겠습니다.
 
+
+***
+
+## 물리 기반 렌더링
+
+물리 기반 렌더링을 구성하는덴 크게 DFG 항이 필요합니다. DFG항은 PBR에서 중요한 역할을 맡고 있고 세부적인 요소는 아래와 같습니다.
+
+**1. D(Normal Distribution)** : 마이크로패싯의 표먼 거칠기를 나타냅니다. 텍스처의 roughness값을 사용하여 물체의 거칠기를 표현하는 항입니다. 이 프로젝트에선 NDF GGX를 사용하였습니다. [코드](https://github.com/lacomaco/Rendering-Engine/blob/8b358c4c00b0062f8ff34f2eaeecd534f014c5ca/GameEngine/shader/pbr.glsl#L58)
+
+
+**2. F(Fresnel)** : 입사 각도에 따라 반사되는 빛의 양을 나타냅니다. 빛의 입사각도가 커질수록 반사율이 증가합니다. 물표면을 바라볼때 수직에 있는 물은 투시가 잘 되지만 수평선에 있는 물에선 하늘이 반사되어 비치는것과 같은 원리입니다. [코드](https://github.com/lacomaco/Rendering-Engine/blob/8b358c4c00b0062f8ff34f2eaeecd534f014c5ca/GameEngine/shader/pbr.glsl#L24)
+
+**3. G(Geometry)** : 표면 미세 구조에서 빛이 차폐되는 정도를 나타냅니다. [코드](https://github.com/lacomaco/Rendering-Engine/blob/8b358c4c00b0062f8ff34f2eaeecd534f014c5ca/GameEngine/shader/pbr.glsl#L71C7-L71C17)
