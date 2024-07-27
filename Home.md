@@ -149,3 +149,23 @@ bilinear sampling을 도입하자 그래도 직각보단 더 나은 그림자를
 
 God Rays 수식에 대한 설명은 생략하겠습니다.
 
+Gpu Gems에서 소개된 Screen Space God Rays 쉐이더를 사용하여 태양은 별도의 렌더 버퍼에서 씬과 독립적으로 렌더링 하도록 하였습니다.
+
+![1](https://github.com/user-attachments/assets/34bbe019-273e-445c-b909-c7507d4a9b22)
+
+이렇게 빛이 강렬하게 퍼지는 씬을 최종 화면에 결합하면 아래와 같은 결과가 나옵니다.
+
+![2](https://github.com/user-attachments/assets/e10d93ef-1490-4bb7-95c8-2d00271284f1)
+
+이러한 화면에 작은 환경효과들을 적용하여 더욱 생동감 있는 씬을 렌더링 할 수 있었습니다.
+
+
+***
+
+이상 글을 마무리 합니다. 긴 글 읽어주셔서 감사합니다.
+
+만약 피드백이 필요하다면 아래 블로그에 댓글을 남겨주세요.
+
+ https://blog.naver.com/lacomaco122 
+
+감사합니다.
