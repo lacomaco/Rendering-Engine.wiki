@@ -128,3 +128,13 @@ CSM의 도입으로 좀 더 선명한 그림자를 얻을 수 있게 되었습�
 
 ![before2](https://github.com/user-attachments/assets/ba3b72db-6844-4345-92a5-350f1b6ad784)
 
+이 빛이 세어나오는데 사용된 쉐도우 맵은 다음과 같습니다.
+
+![스크린샷 2024-07-28 010143](https://github.com/user-attachments/assets/fba9ccdd-b0e8-4770-aa32-37e7de72dc7a)
+
+여전히 작은 해상도로 인하여 직각직각의 그림자를 얻게 되었는데 이 부분은 해상도를 늘리기 보단 샘플링을 바꾸는 방식으로 해결하였습니다. [코드](https://github.com/lacomaco/Rendering-Engine/commit/8b358c4c00b0062f8ff34f2eaeecd534f014c5ca)
+
+PCF에서 주변 그림자를 샘플링할때 4개의 depth값을 보간하여 채우는 방식을 사용하였습니다.
+
+
+
