@@ -117,3 +117,14 @@ View Frustum에서 거리별 섹션을 나누어 별도의 뎁스맵을 만듭�
 
 | ![1](https://github.com/user-attachments/assets/6478c1c8-d716-4929-8e0f-d272a0d160d3) | ![2](https://github.com/user-attachments/assets/4fe56370-5b25-46f2-9b95-5092f9bb2316) | ![3](https://github.com/user-attachments/assets/7f8908c4-9beb-401f-ad34-21cf455b7c16) |
 |:--------------------------:|:--------------------------:|:--------------------------:|
+
+한번에 여러개의 쉐도우맵을 만들어낼시 프레임드랍이 발생하는걸 피하기 위해 인스턴싱을 활용하여 그려내고 이를 Texture2DArray에 담아 쉐이더에서 사용할 수 있도록 구조를 개선하는 작업도 병행하였습니다.
+
+![스크린샷 2024-07-28 005927](https://github.com/user-attachments/assets/729c3746-1cf0-4627-b0a8-e30f69e7d5f0)
+
+CSM의 도입으로 좀 더 선명한 그림자를 얻을 수 있게 되었습니다.
+
+하지만 CSM을 도입한다 하더라도 근본적인 그림자 해상도 이슈에선 벗어날 수 없습니다. 예를 들어서 커튼 사이로 빛이 세어나오는 장면을 보겠습니다.
+
+![before2](https://github.com/user-attachments/assets/ba3b72db-6844-4345-92a5-350f1b6ad784)
+
