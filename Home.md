@@ -36,3 +36,8 @@
 **2. F(Fresnel)** : 입사 각도에 따라 반사되는 빛의 양을 나타냅니다. 빛의 입사각도가 커질수록 반사율이 증가합니다. 물표면을 바라볼때 수직에 있는 물은 투시가 잘 되지만 수평선에 있는 물에선 하늘이 반사되어 비치는것과 같은 원리입니다. [코드](https://github.com/lacomaco/Rendering-Engine/blob/8b358c4c00b0062f8ff34f2eaeecd534f014c5ca/GameEngine/shader/pbr.glsl#L24)
 
 **3. G(Geometry)** : 표면 미세 구조에서 빛이 차폐되는 정도를 나타냅니다. [코드](https://github.com/lacomaco/Rendering-Engine/blob/8b358c4c00b0062f8ff34f2eaeecd534f014c5ca/GameEngine/shader/pbr.glsl#L71C7-L71C17)
+
+![340966073-7cf39f0e-e491-47bc-8833-2ff3bbdc0941](https://github.com/user-attachments/assets/bf21125c-4dc1-47a6-a611-dacd98bc0fa7)
+
+이런 DGF항을 사용하는 Cook Torrance 모델을 BRDF로 Direct Lighting을 구사하였습니다.
+
