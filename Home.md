@@ -67,7 +67,8 @@ PBR을 도입하면서 더 사실적인 고품질 그래픽 이미지를 생성�
 
 처음에는 널리 알려진 Bloom 알고리즘을 적용하였으나, 어두운 부분도 Bloom이 퍼져 그림자의 경계선이 흐려지는 Bloom Disaster를 경험하였습니다. 이를 해결하고자 Physically Based Bloom을 적용하였습니다.
 
-[Bloom Disaster](Bloom 이미지 넣기.)
+![Bloom Disaster](https://github.com/user-attachments/assets/7fc8b3c3-d60d-4a17-9c2c-4625c16ffef2)
+
 (Bloom Disaster 예시)
 
 이 기술은 Call of Duty 팀이 제안하였고, Learn OpenGL에서 소개한 방식을 참고하여 구현하였습니다.
