@@ -63,14 +63,14 @@ PBR을 도입하면서 더 사실적인 고품질 그래픽 이미지를 생성�
 
 ## Bloom
 
-화면에서 좀 더 빛이 퍼지는 느낌을 주기 위해 Bloom 이펙트를 도입하였습니다.
+화면에서 빛이 퍼지는 느낌을 더욱 잘 표현하기 위해 Bloom 이펙트를 도입하였습니다.
 
-처음엔 널리 알려진 Bloom 알고리즘을 적용하였는데 어두운 부분도 Bloom이 퍼져 그림자의 경계선이 흐려지는 Bloom Disaster 현상을 경험하였고 이를 해결하고자 Physically Based Bloom을 적용하였습니다.
+처음에는 널리 알려진 Bloom 알고리즘을 적용하였으나, 어두운 부분도 Bloom이 퍼져 그림자의 경계선이 흐려지는 Bloom Disaster를 경험하였습니다. 이를 해결하고자 Physically Based Bloom을 적용하였습니다.
 
 [Bloom Disaster](Bloom 이미지 넣기.)
 (Bloom Disaster 예시)
 
-이 기술은 Call of Duty 팀이 제안하였고 Learn OpenGL에서 소개한 방식을 따라하여 구현하였습니다.
+이 기술은 Call of Duty 팀이 제안하였고, Learn OpenGL에서 소개한 방식을 참고하여 구현하였습니다.
 
 기존 Bloom은 2개의 버퍼로 밝은 영역의 색을 축출해 뭉개는 방식이라면 Physcailly Based Bloom은 UpSample, Down Sample 알고리즘을 통해 밝은영역을 축출한다는 점이 다릅니다.
 
