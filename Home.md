@@ -67,4 +67,4 @@ PBR을 도입하면서 더 사실적인 고품질 그래픽 이미지를 생성�
 
 처음엔 널리 알려진 Bloom 알고리즘을 적용하였는데 어두운 부분도 Bloom이 퍼져 그림자의 경계선이 흐려지는 Bloom Disaster 현상을 경험하였고 이를 해결하고자 Physically Based Bloom을 적용하였습니다.
 
-[이미지](나중에 넣기)
+[Bloom Disaster](Bloom 이미지 넣기.)
