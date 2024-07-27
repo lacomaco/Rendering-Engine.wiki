@@ -137,4 +137,8 @@ CSM의 도입으로 좀 더 선명한 그림자를 얻을 수 있게 되었습�
 PCF에서 주변 그림자를 샘플링할때 4개의 depth값을 보간하여 채우는 방식을 사용하였습니다.
 
 
+![before3](https://github.com/user-attachments/assets/65e3edf2-db69-4dba-9306-85386bcf61ef)
 
+bilinear sampling을 도입하자 그래도 직각보단 더 나은 그림자를 얻을 수 있게 되었습니다.
+
+## 작은 환경 효과
