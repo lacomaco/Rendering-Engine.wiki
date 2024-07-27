@@ -79,7 +79,10 @@ PBR을 도입하면서 더 사실적인 고품질 그래픽 이미지를 생성�
 
 좀 더 직관적인 설명을 위하여 Render Doc에서 캡처한 이미지도 추가하겠습니다.
 
-| ![1](https://github.com/user-attachments/assets/a8f824fa-7099-4faa-a688-df9efb606239) | ![2]() | ![3]() | ![4]() | ![5]() |
+| ![1](https://github.com/user-attachments/assets/a8f824fa-7099-4faa-a688-df9efb606239) | ![2](https://github.com/user-attachments/assets/8d538ffd-9ada-4f2a-93dd-12070522f8d5) | 
+![3](https://github.com/user-attachments/assets/3d030ac1-ff80-4808-b114-fdb0dff59c91) | 
+![4](https://github.com/user-attachments/assets/cd76ff63-c297-4654-94b8-a65b17b55ec7) | 
+![5](https://github.com/user-attachments/assets/84549a44-8eee-4193-9d06-80ae3ca775aa) |
 |:--------------------------:|:--------------------------:|:--------------------------:|:--------------------------:|:--------------------------:|
 
 이렇게 생성된 Bloom 이펙트는 최종화면과 결합되어 Bloom 효과를 주게 됩니다.
