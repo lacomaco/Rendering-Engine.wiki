@@ -13,7 +13,7 @@
 
 ## 엔진 주요 기능
 
-**물리 기반 렌더링** : [언리얼 엔진에서 소개된 방식](https://cdn2.unrealengine.com/Resources/files/2013SiggraphPresentationsNotes-26915738.pdf)을 이용하여 구현되었습니다. BRDF 함수로 Cook-Torrance 모델을 사용하엿고 GI는 IBL 기법을 사용하였습니다.
+**물리 기반 렌더링** : [언리얼 엔진에서 소개된 방식](https://cdn2.unrealengine.com/Resources/files/2013SiggraphPresentationsNotes-26915738.pdf)을 이용하여 구현되었습니다. BRDF 함수로 Cook-Torrance 모델을 사용하였고 GI는 IBL 기법을 사용하였습니다.
 
 **Bloom** : Bloom Disaster를 피하기 위해 업스케일과 다운스케일을 사용한 Physically Based Bloom을 사용하였습니다.
 
