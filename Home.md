@@ -143,7 +143,7 @@ bilinear sampling을 도입하자 그래도 직각보단 더 나은 그림자를
 
 ## 작은 환경 효과
 
-화면을 렌더링 하는 것 외에도 태양의 빛이 퍼지는 God Rays 효과, 렌즈 플러에 효과들을 추가하여 재미요소를 더 했습니다.
+화면을 렌더링 하는 것 외에도 태양의 빛이 퍼지는 God Rays 효과, 렌즈 플레어 효과들을 추가하여 재미요소를 더 했습니다.
 
 [God Rays](https://developer.nvidia.com/gpugems/gpugems3/part-ii-light-and-shadows/chapter-13-volumetric-light-scattering-post-process)는 Nvidia의 GPU Gems를 참고하였습니다.
 
