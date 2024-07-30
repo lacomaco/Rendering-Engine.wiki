@@ -61,34 +61,6 @@ Phong 라이트 모델은 간편하고 계산이 빠르지만, 현실적인 재�
 
 PBR을 도입하면서 더 사실적인 고품질 그래픽 이미지를 생성할 수 있었고, 라이팅에 대해 심층적으로 이해할 수 있는 계기가 되었습니다.
 
-## Bloom
-
-화면에서 빛이 퍼지는 느낌을 더욱 잘 표현하기 위해 Bloom 이펙트를 도입하였습니다.
-
-처음에는 널리 알려진 Bloom 알고리즘을 적용하였으나, 어두운 부분도 Bloom이 퍼져 그림자의 경계선이 흐려지는 Bloom Disaster를 경험하였습니다. 이를 해결하고자 Physically Based Bloom을 적용하였습니다.
-
-![Bloom Disaster](https://github.com/user-attachments/assets/7fc8b3c3-d60d-4a17-9c2c-4625c16ffef2)
-
-(Bloom Disaster 예시)
-
-이 기술은 Call of Duty 팀이 제안하였고, Learn OpenGL에서 소개한 방식을 참고하여 구현하였습니다.
-
-기존 Bloom은 2개의 버퍼로 밝은 영역의 색을 축출해 뭉개는 방식이라면 Physcailly Based Bloom은 UpSample, Down Sample 알고리즘을 통해 밝은영역을 축출한다는 점이 다릅니다.
-
-![bloom-diagram](https://github.com/user-attachments/assets/a58fac11-9c90-4ef0-a4c5-8db86dcd9b73)
-
-좀 더 직관적인 설명을 위하여 Render Doc에서 캡처한 이미지도 추가하겠습니다.
-
-| ![1](https://github.com/user-attachments/assets/a8f824fa-7099-4faa-a688-df9efb606239) | ![2](https://github.com/user-attachments/assets/8d538ffd-9ada-4f2a-93dd-12070522f8d5) | ![3](https://github.com/user-attachments/assets/3d030ac1-ff80-4808-b114-fdb0dff59c91) | ![4](https://github.com/user-attachments/assets/cd76ff63-c297-4654-94b8-a65b17b55ec7) | ![5](https://github.com/user-attachments/assets/84549a44-8eee-4193-9d06-80ae3ca775aa) |
-|:--------------------------:|:--------------------------:|:--------------------------:|:--------------------------:|:--------------------------:|
-
-이렇게 생성된 Bloom 이펙트는 최종화면과 결합되어 Bloom 효과를 주게 됩니다.
-| 
-![1](https://github.com/user-attachments/assets/b6e8d65f-e02c-4d37-8e0b-bcf9d01d1c2d) | ![2](https://github.com/user-attachments/assets/9b84e1ea-345d-4111-8791-81488090d638) |
-|:--------------------------:|:--------------------------:|
-
-(좌 : Bloom 없음, 우 : Bloom 있음)
-
 ## 그림자 구현 및 개선
 
 그림자는 제가 가장 열정적으로 구현한 요소 중 하나입니다. 그림자는 물체의 위치와 깊이를 파악하게 해주는 화면에서 중요한 요소이면서 동시에 구현하기 까다로운 부분이 다소 있습니다. 이 과정에서 저는 PCF와 CSM을 적용하여 여러 개선을 진행하였습니다.
@@ -140,6 +112,36 @@ PCF에서 주변 그림자를 샘플링할때 4개의 depth값을 보간하여 �
 ![before3](https://github.com/user-attachments/assets/65e3edf2-db69-4dba-9306-85386bcf61ef)
 
 bilinear sampling을 도입하자 그래도 직각보단 더 나은 그림자를 얻을 수 있게 되었습니다.
+
+
+## Bloom
+
+화면에서 빛이 퍼지는 느낌을 더욱 잘 표현하기 위해 Bloom 이펙트를 도입하였습니다.
+
+처음에는 널리 알려진 Bloom 알고리즘을 적용하였으나, 어두운 부분도 Bloom이 퍼져 그림자의 경계선이 흐려지는 Bloom Disaster를 경험하였습니다. 이를 해결하고자 Physically Based Bloom을 적용하였습니다.
+
+![Bloom Disaster](https://github.com/user-attachments/assets/7fc8b3c3-d60d-4a17-9c2c-4625c16ffef2)
+
+(Bloom Disaster 예시)
+
+이 기술은 Call of Duty 팀이 제안하였고, Learn OpenGL에서 소개한 방식을 참고하여 구현하였습니다.
+
+기존 Bloom은 2개의 버퍼로 밝은 영역의 색을 축출해 뭉개는 방식이라면 Physcailly Based Bloom은 UpSample, Down Sample 알고리즘을 통해 밝은영역을 축출한다는 점이 다릅니다.
+
+![bloom-diagram](https://github.com/user-attachments/assets/a58fac11-9c90-4ef0-a4c5-8db86dcd9b73)
+
+좀 더 직관적인 설명을 위하여 Render Doc에서 캡처한 이미지도 추가하겠습니다.
+
+| ![1](https://github.com/user-attachments/assets/a8f824fa-7099-4faa-a688-df9efb606239) | ![2](https://github.com/user-attachments/assets/8d538ffd-9ada-4f2a-93dd-12070522f8d5) | ![3](https://github.com/user-attachments/assets/3d030ac1-ff80-4808-b114-fdb0dff59c91) | ![4](https://github.com/user-attachments/assets/cd76ff63-c297-4654-94b8-a65b17b55ec7) | ![5](https://github.com/user-attachments/assets/84549a44-8eee-4193-9d06-80ae3ca775aa) |
+|:--------------------------:|:--------------------------:|:--------------------------:|:--------------------------:|:--------------------------:|
+
+이렇게 생성된 Bloom 이펙트는 최종화면과 결합되어 Bloom 효과를 주게 됩니다.
+| 
+![1](https://github.com/user-attachments/assets/b6e8d65f-e02c-4d37-8e0b-bcf9d01d1c2d) | ![2](https://github.com/user-attachments/assets/9b84e1ea-345d-4111-8791-81488090d638) |
+|:--------------------------:|:--------------------------:|
+
+(좌 : Bloom 없음, 우 : Bloom 있음)
+
 
 ## 작은 환경 효과
 
