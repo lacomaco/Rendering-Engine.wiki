@@ -21,7 +21,7 @@
 
 **작은 환경 효과** : Screen Space God Rays, Lens Flare Effect를 추가하였습니다.
 
-**그 외 사소한 것들** : 그외에 SSAO, HDR, ACES Tone Mapping등 여러 기술을 혼합하여 엔진을 구성하였습니다. 하지만 이 부분은 작은 기능들이기 때문에 상세히 소개하지는 않겠습니다.
+**그 외 사소한 것들** : 그외에 SSAO, HDR, ACES Tone Mapping,Deferred Rendering등 여러 기술을 혼합하여 엔진을 구성하였습니다. 하지만 이 부분은 작은 기능들이기 때문에 상세히 소개하지는 않겠습니다.
 
 
 ***
