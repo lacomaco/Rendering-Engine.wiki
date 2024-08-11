@@ -28,6 +28,17 @@
 
 ***
 
+## Spherical Harmonics
+
+![Spherical_Harmonics](https://github.com/user-attachments/assets/da6492e1-3c0d-4bea-91a4-15de2a997355)
+
+Spherical Harmonics는 조면 환경을 좀 더 효율적으로 표현하기 위한 수학적 기법입니다. 
+SH(Spherical Harmonics)에 대해서 간단하게 설명하면 SH는 구면 좌표계에서 특정 기저를 만들어 내고 그 기저를 바탕으로 계수를 생성할 수 있습니다.
+렌더링시 만들어낸 계수와 SH 기저를 활용하여 조명을 근사화함으로써 실제 조명과 유사한 효과를 구현할 수 있습니다.
+
+
+
+
 ## 물리 기반 렌더링
 
 물리 기반 렌더링을 구성하는덴 크게 DFG 항이 필요합니다. DFG항은 PBR에서 중요한 역할을 맡고 있고 세부적인 요소는 아래와 같습니다.
