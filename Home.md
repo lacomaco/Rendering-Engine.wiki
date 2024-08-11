@@ -38,6 +38,8 @@ SH(Spherical Harmonics)에 대해서 간단하게 설명하면 SH는 구면 좌�
 
 이 프로젝트에선 Compute Shader를 사용해 SH 계수를 생성하고 이를 활용해 간접조명을 표현하였습니다.
 
+Spherical Harmonics에 대한 자세한 내용은 제가 운영하는 [블로그](https://blog.naver.com/lacomaco122/223542335924)를 참고해주세요. 
+
 ### 성과
 
 
