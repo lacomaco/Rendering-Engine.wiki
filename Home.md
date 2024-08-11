@@ -39,12 +39,11 @@ SH(Spherical Harmonics)에 대해서 간단하게 설명하면 SH는 구면 좌�
 이 프로젝트에선 Compute Shader를 사용해 SH 계수를 만들어내고 렌더링시 이를 활용해 간접조명을 표현하는데 사용되었습니다.
 
 ### 성과
-![SH](https://github.com/user-attachments/assets/4eb198e5-b747-4d2d-99be-3f30ef7462ce)
 
 
-| ![좌](https://github.com/user-attachments/assets/4eb198e5-b747-4d2d-99be-3f30ef7462ce) | ![우](https://github.com/user-attachments/assets/62beb9e0-5c48-4a59-966a-cbfae954f1dd) |
+| ![좌](https://github.com/user-attachments/assets/4eb198e5-b747-4d2d-99be-3f30ef7462ce) | ![우](https://github.com/user-attachments/assets/618f4648-0b08-4a20-96dd-80fc1f3d417a) |
 |:--------------------------:|:--------------------------:|
-| Phong + IBL | PBR + IBL |
+| Spherical Harmonics 적용 | 미적용 |
 
 
 ## 물리 기반 렌더링
