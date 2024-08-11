@@ -13,7 +13,7 @@
 
 ## 엔진 주요 기능
 
-**Spherical Harmonics Based Irradiance Map 생성** : [GPU Gems에서 소개된 방식](https://developer.nvidia.com/gpugems/gpugems2/part-ii-shading-lighting-and-shadows/chapter-10-real-time-computation-dynamic)을 바탕으로 SH 함수를 사용하여 Irradiance Map을 압축시킨 후 렌더링시 복원하는 기법을 사용하였습니다. [논문](https://3dvar.com/Green2003Spherical.pdf)
+**Spherical Harmonics Based Irradiance Map 생성** : Spherical Harmonics을 응용하여 Irradiance Map을 생성하는 기능입니다. 이 기법은 [GPU Gems에서 소개되었고](https://developer.nvidia.com/gpugems/gpugems2/part-ii-shading-lighting-and-shadows/chapter-10-real-time-computation-dynamic) Robin Green의 [논문](https://3dvar.com/Green2003Spherical.pdf)을 참고하여 구현하였습니다.
 
 **물리 기반 렌더링** : [언리얼 엔진에서 소개된 방식](https://cdn2.unrealengine.com/Resources/files/2013SiggraphPresentationsNotes-26915738.pdf)을 이용하여 구현되었습니다. BRDF 함수로 Cook-Torrance 모델을 사용하였고 GI는 IBL 기법을 사용하였습니다.
 
